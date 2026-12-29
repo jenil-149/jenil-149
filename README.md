@@ -6,94 +6,97 @@
 
 <br />
 
-### `01` &nbsp; About Me
+### `01` &nbsp; About
 
-Software developer focused on building reliable AI pipelines, backend services, and full-stack web applications. I care about clear architecture, relational data modeling, and shipping software that solves concrete problems rather than demo toys.
-
-- **Interests:** Multi-agent AI systems, retrieval-augmented generation, backend engineering, and developer tools
-- **Current focus:** Human-in-the-loop agent workflows, hybrid search with `pgvector` + FTS, and static code analysis
-
----
-
-### `02` &nbsp; Featured Projects
-
-**[Trackwise](https://github.com/jenil-149/Trackwise)** &nbsp;·&nbsp; [Live Demo](https://trackwise-jenil14.vercel.app)  
-Adaptive coding-practice and interview-readiness platform that turns problem history, transient C++ AST analysis, and structured reflections into concept mastery, daily workouts, and evidence-grounded hints.  
-`Next.js 16` `FastAPI` `Chrome MV3` `Tree-sitter C++` `Supabase PG17` `pgvector` `Gemini API` `Docker`
+Software developer building reliable AI pipelines, backend services, and developer tools. I prioritize clean architecture, relational data modeling, and working systems over flashy demos.
 
 <br />
 
-**[Scholaris: Multi-Agent Research System](https://github.com/jenil-149/Multi-Agent-Research-System-Architecture)** &nbsp;·&nbsp; [Live Demo](http://13.207.232.123:3000)  
-Autonomous human-in-the-loop multi-agent AI pipeline for deep academic literature reviews, combining stateful orchestration with vector search and async task infrastructure.  
-`Python` `LangGraph` `FastAPI` `Gemini` `PostgreSQL` `pgvector` `Redis` `React 19` `Vite` `Docker Compose`
+### `02` &nbsp; Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/jenil-149/Trackwise">Trackwise</a></strong> &nbsp;·&nbsp; <a href="https://trackwise-jenil14.vercel.app">Live</a></p>
+      <p>Adaptive coding-practice and interview-readiness platform turning problem history, transient C++ AST analysis, and reflections into concept mastery and targeted workouts.</p>
+      <p><sub><code>Next.js 16</code> · <code>FastAPI</code> · <code>Chrome MV3</code> · <code>Tree-sitter</code> · <code>Supabase pgvector</code> · <code>Gemini API</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/jenil-149/Multi-Agent-Research-System-Architecture">Scholaris</a></strong> &nbsp;·&nbsp; <a href="http://13.207.232.123:3000">Live</a></p>
+      <p>Autonomous human-in-the-loop multi-agent pipeline for academic literature reviews, combining stateful orchestration with vector retrieval and async task queues.</p>
+      <p><sub><code>Python</code> · <code>LangGraph</code> · <code>FastAPI</code> · <code>pgvector</code> · <code>Redis</code> · <code>React 19</code> · <code>Docker</code></sub></p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
-**[Pattern++](https://github.com/jenil-149/pattern_plus_plus)** &nbsp;·&nbsp; [Live Demo](https://patternplusplus.vercel.app)  
-LeetCode study tracker that syncs accepted submissions via GraphQL and generates personalized Daily 3 workouts using the SM-2 spaced-repetition algorithm with load-balanced review scheduling.  
-`TypeScript` `Next.js` `Supabase Auth` `LeetCode GraphQL`
-
-<br />
+**[Pattern++](https://github.com/jenil-149/pattern_plus_plus)** &nbsp;·&nbsp; [Live](https://patternplusplus.vercel.app)  
+LeetCode study tracker that syncs accepted submissions via GraphQL and schedules Daily 3 workouts using the SM-2 spaced-repetition algorithm. &nbsp;<sub>`TypeScript` · `Next.js` · `Supabase Auth`</sub>
 
 **[StreamDB](https://github.com/jenil-149/Stream_DB)**  
-Minimal, normalized PostgreSQL relational database for a music streaming platform with 21 tables, 1 view (`user_effective_tier`), and a real-world seed dataset covering billing, catalog, curation, and ad injection.  
-`PostgreSQL` `PL/pgSQL`
-
-<br />
+Normalized PostgreSQL relational database for a music streaming platform with 21 tables, 1 view (`user_effective_tier`), and real-world seed data. &nbsp;<sub>`PostgreSQL` · `PL/pgSQL`</sub>
 
 **[Chef_AI](https://github.com/jenil-149/Chef_AI)**  
-React recipe generator that converts a list of ingredients into structured, formatted recipes using Google Gemini 2.5 Flash.  
-`React` `Gemini 2.5 Flash` `CSS`
+React recipe generator that converts ingredient lists into structured recipes using Google Gemini 2.5 Flash. &nbsp;<sub>`React` · `Gemini 2.5 Flash` · `CSS`</sub>
 
----
+<br />
 
-### `03` &nbsp; Technical Skills
+### `03` &nbsp; Skills
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Python` `TypeScript` `JavaScript` `C++` `SQL` `PL/pgSQL` `HTML/CSS` |
-| **Frontend** | `React` `Next.js` `Vite` |
-| **Backend** | `FastAPI` `REST APIs` `Chrome Extensions (MV3)` |
-| **AI / ML** | `LangGraph` `Google Gemini API` `RAG` `Embeddings` `Hybrid RRF` |
-| **Databases** | `PostgreSQL` `pgvector` `Supabase` `Redis` |
-| **DevOps & Tools** | `Docker` `Docker Compose` `GitHub Actions` `Git` `Vercel` |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <p><strong>Languages</strong><br /><sub>Python, TypeScript, JavaScript, C++, SQL, PL/pgSQL, HTML/CSS</sub></p>
+      <p><strong>Frontend</strong><br /><sub>React, Next.js, Vite</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <p><strong>Backend</strong><br /><sub>FastAPI, REST APIs, Chrome Extensions (MV3)</sub></p>
+      <p><strong>AI / ML</strong><br /><sub>LangGraph, Gemini API, RAG, Embeddings, Hybrid RRF</sub></p>
+    </td>
+    <td width="34%" valign="top">
+      <p><strong>Databases</strong><br /><sub>PostgreSQL, pgvector, Supabase, Redis</sub></p>
+      <p><strong>DevOps &amp; tools</strong><br /><sub>Docker, Docker Compose, GitHub Actions, Git, Vercel</sub></p>
+    </td>
+  </tr>
+</table>
 
----
+<br />
 
-### `04` &nbsp; GitHub Activity
+### `04` &nbsp; Activity
 
 <div align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=jenil-149&theme=github-dark&style=aura" alt="GitHub Stats" width="49%" />
-  <img src="https://www.gitskins.com/api/section/stack?username=jenil-149&theme=github-dark&style=aura" alt="Language Stack" width="49%" />
+  <img src="https://www.gitskins.com/api/section/stats?username=jenil-149&theme=github-dark&style=clean" alt="GitHub repository statistics for jenil-149" width="49%" />
+  <img src="https://www.gitskins.com/api/section/stack?username=jenil-149&theme=github-dark&style=clean" alt="Primary language distribution for jenil-149" width="49%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=jenil-149&theme=github-dark&style=aura" alt="Contribution Heatmap" width="100%" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=jenil-149&theme=github-dark&style=clean" alt="GitHub contribution heatmap for jenil-149" width="100%" />
 </div>
 
----
+<br />
 
-### `05` &nbsp; Currently Exploring
+### `05` &nbsp; Exploring
 
-- **Agent orchestration:** Stateful, human-in-the-loop workflows and evaluation guardrails
-- **Retrieval systems:** Hybrid search combining dense vectors (`pgvector`) with full-text ranking
+- **Agent orchestration:** Stateful human-in-the-loop workflows and evaluation guardrails
+- **Hybrid retrieval:** Dense vector search (`pgvector`) paired with full-text ranking
 - **Code intelligence:** In-memory AST parsing and analysis with Tree-sitter
-- **Data engineering:** Schema normalization, row-level security, and query performance in PostgreSQL
+- **Database engineering:** Schema normalization, row-level security, and query tuning
 
----
+<br />
 
 ### `06` &nbsp; Connect
 
 [GitHub](https://github.com/jenil-149) &nbsp;·&nbsp; [Portfolio](https://portfolio-jenil14.vercel.app) &nbsp;·&nbsp; [Email](mailto:jenil140509@gmail.com)
 
-<sub>Building thoughtfully, shipping iteratively. Always glad to talk engineering, AI systems, or open-source collaboration.</sub>
+<sub>Building thoughtfully and shipping iteratively. Reach out to talk backend systems, AI tooling, or collaboration.</sub>
 
 <br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Jenil Mistry" src="./assets/footer-dark.svg" width="100%" />
+  <img alt="Jenil Mistry footer" src="./assets/footer-dark.svg" width="100%" />
 </picture>
