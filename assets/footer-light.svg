@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1184 56" width="1184" height="56" role="img" aria-label="Footer">
+  <defs>
+    <style>
+      .mono { font-family: 'Mona Sans Mono', 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1184" height="56" fill="#f2f5f3"/>
+  <rect x="0" y="0" width="1184" height="2" fill="#0d6731"/>
+  <line x1="0" y1="55.5" x2="1184" y2="55.5" stroke="#d2d9d4" stroke-width="1"/>
+  <text x="28" y="34" class="mono" font-size="12" font-weight="500" fill="#58635b">JENIL MISTRY · GITHUB.COM/JENIL-149</text>
+  <text x="1156" y="34" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#08872b">BUILT IN PUBLIC</text>
+</svg>
