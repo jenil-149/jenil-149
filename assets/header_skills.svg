@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" shape-rendering="crispEdges"><style>
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+@keyframes drift{from{transform:translateX(-48px)}to{transform:translateX(48px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blink{0%,48%{opacity:1}52%,100%{opacity:.15}}
+@keyframes sway{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+@keyframes steam{0%{transform:translateY(0);opacity:0}30%{opacity:.75}100%{transform:translateY(-20px);opacity:0}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes floaty{0%,100%{transform:translateY(2px)}50%{transform:translateY(-5px)}}
+@keyframes shd{0%,100%{opacity:.5;transform:scaleX(1)}50%{opacity:.2;transform:scaleX(.72)}}
+@keyframes dash{to{stroke-dashoffset:-20}}
+@keyframes flick{0%,100%{opacity:.055}50%{opacity:.11}}
+@keyframes scroll{to{transform:translateY(-78px)}}
+@keyframes cat-patrol{0%,56%,100%{transform:translateX(0)}66%{transform:translateX(14px)}78%,88%{transform:translateX(30px)}95%{transform:translateX(12px)}}
+@keyframes cat-legs{0%,56%,88%,100%{transform:translateY(0)}63%,75%,93%{transform:translateY(-2px)}69%,81%{transform:translateY(1px)}}
+@keyframes cat-look{0%,38%,100%{transform:rotate(0)}44%,50%{transform:rotate(-3deg)}55%,60%{transform:rotate(2deg)}}
+@keyframes cat-tail{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(6deg)}}
+@keyframes car-drive{0%{transform:translate(0,0);opacity:0}8%{opacity:1}90%{opacity:1}100%{transform:translate(472px,144px);opacity:0}}
+@keyframes boat-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes blimp-drift{0%,100%{transform:translateX(0)}50%{transform:translateX(16px)}}
+@keyframes bird-fly{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-5px)}}
+@keyframes beam{0%,100%{opacity:.14}50%{opacity:.28}}
+@keyframes wave{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}}
+@keyframes room-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.5px)}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+.cl{animation:drift 18s ease-in-out infinite alternate}
+.sp{animation:spin 3600s linear infinite}
+.sph{animation-duration:43200s}
+.bk{animation:blink 1.4s steps(1) infinite}
+.sw{animation:sway 4.2s ease-in-out infinite}
+.st{animation:steam 2.5s ease-in infinite}
+.pl{animation:pulse 2.6s ease-in-out infinite}
+.fy{animation:floaty 3.2s ease-in-out infinite}
+.shd{animation:shd 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.dh{animation:dash 1.4s linear infinite}
+.fl{animation:flick 3.4s ease-in-out infinite}
+.sc{animation:scroll 14s linear infinite}
+.pc-fan{animation:spin 2.4s linear infinite;transform-box:fill-box;transform-origin:50% 50%}
+.room-scene{animation:room-float 16s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.cat-walk{animation:cat-patrol 17s ease-in-out infinite}
+.cat-leg-a{animation:cat-legs 17s ease-in-out infinite}
+.cat-leg-b{animation:cat-legs 17s ease-in-out infinite reverse}
+.cat-head{animation:cat-look 17s ease-in-out infinite;transform-box:fill-box;transform-origin:left bottom}
+.cat-tail{animation:cat-tail 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:100% 100%}
+.car{animation:car-drive 13s linear infinite}
+.boat{animation:boat-bob 4s ease-in-out infinite}
+.blimp{animation:blimp-drift 10s ease-in-out infinite}
+.bird{animation:bird-fly 6s ease-in-out infinite alternate}
+.bm{animation:beam 4s ease-in-out infinite}
+.wv{animation:wave 5s ease-in-out infinite alternate}
+.bb{animation:bob 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><text x="8" y="30" font-family="'Courier New', Courier, monospace" font-size="22" font-weight="bold" fill="#8FD168">&gt; SKILLS</text><line x1="139" y1="22" x2="900" y2="22" stroke="#8FD168" stroke-width="2" stroke-dasharray="4 6" opacity="0.55" class="dh"/></svg>

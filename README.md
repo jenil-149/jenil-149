@@ -1,119 +1,55 @@
-# Jenil Mistry
+<img width="100%" alt="Pixel developer studio" src="assets/room.svg">
 
-**Software developer building AI systems, backend services, and full-stack tools.**
+<img width="100%" alt="About Jenil Mistry" src="assets/about.svg">
 
-[![Portfolio](https://img.shields.io/badge/SITE-portfolio--jenil14.vercel.app-E8C547?style=flat-square&labelColor=111111&color=E8C547)](https://portfolio-jenil14.vercel.app)
-[![GitHub](https://img.shields.io/badge/GITHUB-%40jenil--149-F8F5EA?style=flat-square&labelColor=111111&color=F8F5EA)](https://github.com/jenil-149)
-[![Email](https://img.shields.io/badge/EMAIL-jenil140509%40gmail.com-8FD168?style=flat-square&labelColor=111111&color=8FD168)](mailto:jenil140509@gmail.com)
+<img width="100%" alt="Contribution city: yearly contributions, pull requests, commits, and best streak" src="assets/city.svg">
 
----
+<img width="100%" alt="Projects" src="assets/header_projects.svg">
 
-### `01` &nbsp; About
+<p align="center">
+  <a href="https://github.com/jenil-149/Trackwise"><img width="49%" alt="Trackwise" src="assets/card_0.svg"></a>
+  <a href="https://github.com/jenil-149/pattern_plus_plus"><img width="49%" alt="Pattern++" src="assets/card_1.svg"></a>
+  <a href="https://github.com/jenil-149/Stream_DB"><img width="49%" alt="Stream_DB" src="assets/card_2.svg"></a>
+  <a href="https://github.com/jenil-149/next_beat"><img width="49%" alt="next_beat" src="assets/card_3.svg"></a>
+  <a href="https://github.com/jenil-149/Leetcommit"><img width="49%" alt="Leetcommit" src="assets/card_4.svg"></a>
+  <a href="https://github.com/jenil-149/Chef_AI"><img width="49%" alt="Chef_AI" src="assets/card_5.svg"></a>
+</p>
 
-I'm a software developer working across Python, TypeScript, C++, and PostgreSQL. I focus on clear system architecture, relational data modeling, and shipping software that works reliably outside a demo.
+<img width="100%" alt="Skills" src="assets/header_skills.svg">
 
-| ![Focus](https://img.shields.io/badge/FOCUS-8FD168?style=flat-square) | ![Public Repos](https://img.shields.io/badge/PUBLIC%20REPOS-B07EF0?style=flat-square) | ![Live Apps](https://img.shields.io/badge/LIVE%20APPS-E8C547?style=flat-square) |
-| :--- | :--- | :--- |
-| Multi-agent AI, backend APIs, developer tools | **13** public repositories | **4** deployed applications |
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-161d28?style=for-the-badge&logo=python&logoColor=3776AB">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161d28?style=for-the-badge&logo=typescript&logoColor=3178C6">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161d28?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-161d28?style=for-the-badge&logo=cplusplus&logoColor=00599C">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161d28?style=for-the-badge&logo=postgresql&logoColor=4169E1">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-161d28?style=for-the-badge&logo=html5&logoColor=E34F26">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-161d28?style=for-the-badge&logo=css&logoColor=663399">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-161d28?style=for-the-badge&logo=nextdotjs&logoColor=F8F5EA">
+  <img alt="React" src="https://img.shields.io/badge/React-161d28?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-161d28?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4">
+  <img alt="Framer Motion" src="https://img.shields.io/badge/Framer%20Motion-161d28?style=for-the-badge&logo=framer&logoColor=E8C547">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-161d28?style=for-the-badge&logo=fastapi&logoColor=009688">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-161d28?style=for-the-badge&logo=supabase&logoColor=3ECF8E">
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-161d28?style=for-the-badge&logo=redis&logoColor=FF4438">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-161d28?style=for-the-badge&logo=docker&logoColor=2496ED">
+  <img alt="Git" src="https://img.shields.io/badge/Git-161d28?style=for-the-badge&logo=git&logoColor=F05032">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-161d28?style=for-the-badge&logo=github&logoColor=F8F5EA">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-161d28?style=for-the-badge&logo=linux&logoColor=FCC624">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-161d28?style=for-the-badge&logo=googlegemini&logoColor=B07EF0">
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-161d28?style=for-the-badge&logo=langchain&logoColor=8FD168">
+</p>
 
----
+<img width="100%" alt="Connect" src="assets/header_connect.svg">
 
-### `02` &nbsp; Selected work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/01%20%2F%20PLATFORM-TRACKWISE-8FD168?style=flat-square&labelColor=111111&color=8FD168" alt="Trackwise" height="28" /></p>
-      <p>Adaptive coding-practice and interview-readiness platform turning problem history, transient C++ AST analysis, and reflections into concept mastery and targeted workouts.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js%2016-1B1B18?style=flat-square&logo=nextdotjs&logoColor=F8F5EA" alt="Next.js 16" />
-        <img src="https://img.shields.io/badge/FastAPI-1B1B18?style=flat-square&logo=fastapi&logoColor=8FD168" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Supabase-1B1B18?style=flat-square&logo=supabase&logoColor=8FD168" alt="Supabase" />
-        <img src="https://img.shields.io/badge/Gemini-1B1B18?style=flat-square&logo=googlegemini&logoColor=B07EF0" alt="Gemini" />
-      </p>
-      <p>
-        <a href="https://trackwise-jenil14.vercel.app"><img src="https://img.shields.io/badge/LIVE%20DEMO-8FD168?style=flat-square" alt="Trackwise Live Demo" /></a>
-        <a href="https://github.com/jenil-149/Trackwise"><img src="https://img.shields.io/badge/VIEW%20REPO-1B1B18?style=flat-square" alt="Trackwise Repo" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/02%20%2F%20AI%20SYSTEMS-SCHOLARIS-B07EF0?style=flat-square&labelColor=111111&color=B07EF0" alt="Scholaris" height="28" /></p>
-      <p>Autonomous human-in-the-loop multi-agent pipeline for deep academic literature reviews, combining stateful orchestration with vector search and async task queues.</p>
-      <p>
-        <img src="https://img.shields.io/badge/LangGraph-1B1B18?style=flat-square&logo=langchain&logoColor=E8C547" alt="LangGraph" />
-        <img src="https://img.shields.io/badge/FastAPI-1B1B18?style=flat-square&logo=fastapi&logoColor=8FD168" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Redis-1B1B18?style=flat-square&logo=redis&logoColor=F28C28" alt="Redis" />
-        <img src="https://img.shields.io/badge/React%2019-1B1B18?style=flat-square&logo=react&logoColor=F8F5EA" alt="React 19" />
-      </p>
-      <p>
-        <a href="http://13.207.232.123:3000"><img src="https://img.shields.io/badge/LIVE%20DEMO-B07EF0?style=flat-square" alt="Scholaris Live Demo" /></a>
-        <a href="https://github.com/jenil-149/Multi-Agent-Research-System-Architecture"><img src="https://img.shields.io/badge/VIEW%20REPO-1B1B18?style=flat-square" alt="Scholaris Repo" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/03%20%2F%20WEB%20APP-PATTERN%2B%2B-E8C547?style=flat-square&labelColor=111111&color=E8C547" alt="Pattern++" height="28" /></p>
-      <p>LeetCode study tracker that syncs accepted submissions via GraphQL and schedules Daily 3 workouts using the SM-2 spaced-repetition algorithm.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-1B1B18?style=flat-square&logo=typescript&logoColor=F8F5EA" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Next.js-1B1B18?style=flat-square&logo=nextdotjs&logoColor=F8F5EA" alt="Next.js" />
-        <img src="https://img.shields.io/badge/Supabase%20Auth-1B1B18?style=flat-square&logo=supabase&logoColor=8FD168" alt="Supabase Auth" />
-      </p>
-      <p>
-        <a href="https://patternplusplus.vercel.app"><img src="https://img.shields.io/badge/LIVE%20DEMO-E8C547?style=flat-square" alt="Pattern++ Live Demo" /></a>
-        <a href="https://github.com/jenil-149/pattern_plus_plus"><img src="https://img.shields.io/badge/VIEW%20REPO-1B1B18?style=flat-square" alt="Pattern++ Repo" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/04%20%2F%20DATABASE-STREAMDB-F28C28?style=flat-square&labelColor=111111&color=F28C28" alt="StreamDB" height="28" /></p>
-      <p>Normalized PostgreSQL relational database for a music streaming platform with 21 tables, 1 view (<code>user_effective_tier</code>), and real-world seed data.</p>
-      <p>
-        <img src="https://img.shields.io/badge/PostgreSQL-1B1B18?style=flat-square&logo=postgresql&logoColor=B07EF0" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/PL%2FpgSQL-1B1B18?style=flat-square" alt="PL/pgSQL" />
-      </p>
-      <p>
-        <a href="https://github.com/jenil-149/Stream_DB"><img src="https://img.shields.io/badge/VIEW%20REPO-1B1B18?style=flat-square" alt="StreamDB Repo" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-**[Chef_AI](https://github.com/jenil-149/Chef_AI)**  
-React recipe generator converting ingredient lists into structured recipes via Google Gemini 2.5 Flash. &nbsp;<img src="https://img.shields.io/badge/React-1B1B18?style=flat-square&logo=react&logoColor=F8F5EA" alt="React" /> <img src="https://img.shields.io/badge/Gemini%202.5%20Flash-1B1B18?style=flat-square&logo=googlegemini&logoColor=B07EF0" alt="Gemini 2.5 Flash" />
-
----
-
-### `03` &nbsp; Tech stack
-
-**Languages**  
-<img src="https://img.shields.io/badge/Python-1B1B18?style=flat-square&logo=python&logoColor=E8C547" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-1B1B18?style=flat-square&logo=typescript&logoColor=F8F5EA" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-1B1B18?style=flat-square&logo=javascript&logoColor=E8C547" alt="JavaScript" /> <img src="https://img.shields.io/badge/C%2B%2B-1B1B18?style=flat-square&logo=cplusplus&logoColor=B07EF0" alt="C++" /> <img src="https://img.shields.io/badge/SQL-1B1B18?style=flat-square&logo=postgresql&logoColor=F8F5EA" alt="SQL" /> <img src="https://img.shields.io/badge/HTML%2FCSS-1B1B18?style=flat-square&logo=html5&logoColor=F28C28" alt="HTML/CSS" />
-
-**Frontend**  
-<img src="https://img.shields.io/badge/React-1B1B18?style=flat-square&logo=react&logoColor=F8F5EA" alt="React" /> <img src="https://img.shields.io/badge/Next.js-1B1B18?style=flat-square&logo=nextdotjs&logoColor=F8F5EA" alt="Next.js" /> <img src="https://img.shields.io/badge/Vite-1B1B18?style=flat-square&logo=vite&logoColor=B07EF0" alt="Vite" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-1B1B18?style=flat-square&logo=tailwindcss&logoColor=8FD168" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Framer%20Motion-1B1B18?style=flat-square&logo=framer&logoColor=E8C547" alt="Framer Motion" />
-
-**Backend**  
-<img src="https://img.shields.io/badge/FastAPI-1B1B18?style=flat-square&logo=fastapi&logoColor=8FD168" alt="FastAPI" /> <img src="https://img.shields.io/badge/REST%20APIs-1B1B18?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/Chrome%20MV3-1B1B18?style=flat-square&logo=googlechrome&logoColor=E8C547" alt="Chrome MV3" />
-
-**AI / ML**  
-<img src="https://img.shields.io/badge/LangGraph-1B1B18?style=flat-square&logo=langchain&logoColor=E8C547" alt="LangGraph" /> <img src="https://img.shields.io/badge/Google%20Gemini-1B1B18?style=flat-square&logo=googlegemini&logoColor=B07EF0" alt="Google Gemini" /> <img src="https://img.shields.io/badge/RAG-1B1B18?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/pgvector-1B1B18?style=flat-square" alt="pgvector" />
-
-**Databases**  
-<img src="https://img.shields.io/badge/PostgreSQL-1B1B18?style=flat-square&logo=postgresql&logoColor=B07EF0" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Supabase-1B1B18?style=flat-square&logo=supabase&logoColor=8FD168" alt="Supabase" /> <img src="https://img.shields.io/badge/Redis-1B1B18?style=flat-square&logo=redis&logoColor=F28C28" alt="Redis" />
-
-**Design & tools**  
-<img src="https://img.shields.io/badge/Figma-1B1B18?style=flat-square&logo=figma&logoColor=F28C28" alt="Figma" /> <img src="https://img.shields.io/badge/Git-1B1B18?style=flat-square&logo=git&logoColor=F28C28" alt="Git" /> <img src="https://img.shields.io/badge/Docker-1B1B18?style=flat-square&logo=docker&logoColor=F8F5EA" alt="Docker" /> <img src="https://img.shields.io/badge/GitHub%20Actions-1B1B18?style=flat-square&logo=githubactions&logoColor=F8F5EA" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Vercel-1B1B18?style=flat-square&logo=vercel&logoColor=F8F5EA" alt="Vercel" />
-
----
-
-### `04` &nbsp; Currently exploring
-
-<img src="https://img.shields.io/badge/AI%20%2F%20ML-1B1B18?style=flat-square&logo=googlegemini&logoColor=B07EF0" alt="AI / ML" /> <img src="https://img.shields.io/badge/Data%20Science-1B1B18?style=flat-square&logo=python&logoColor=E8C547" alt="Data Science" /> <img src="https://img.shields.io/badge/System%20Design-1B1B18?style=flat-square&logo=diagramsdotnet&logoColor=8FD168" alt="System Design" />
-
----
-
-### `05` &nbsp; Connect
-
-[GitHub](https://github.com/jenil-149) &nbsp;·&nbsp; [Portfolio](https://portfolio-jenil14.vercel.app) &nbsp;·&nbsp; [Email](mailto:jenil140509@gmail.com)
-
-<sub>jenil-149 · portfolio-jenil14.vercel.app</sub>
+<p align="center">
+  <a href="https://portfolio-jenil14.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-E8C547?style=for-the-badge&logo=vercel&logoColor=111111"></a>
+  &nbsp;
+  <a href="mailto:jenil140509@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-F28C28?style=for-the-badge&logo=gmail&logoColor=111111"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/jenil-mistry-2754b531a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/jenil_captures"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-B07EF0?style=for-the-badge&logo=instagram&logoColor=111111"></a>
+  &nbsp;
+  <a href="https://github.com/jenil-149"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-8FD168?style=for-the-badge&logo=github&logoColor=111111"></a>
+</p>

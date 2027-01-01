@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="152" viewBox="0 0 900 152" shape-rendering="crispEdges"><style>
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+@keyframes drift{from{transform:translateX(-48px)}to{transform:translateX(48px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blink{0%,48%{opacity:1}52%,100%{opacity:.15}}
+@keyframes sway{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+@keyframes steam{0%{transform:translateY(0);opacity:0}30%{opacity:.75}100%{transform:translateY(-20px);opacity:0}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes floaty{0%,100%{transform:translateY(2px)}50%{transform:translateY(-5px)}}
+@keyframes shd{0%,100%{opacity:.5;transform:scaleX(1)}50%{opacity:.2;transform:scaleX(.72)}}
+@keyframes dash{to{stroke-dashoffset:-20}}
+@keyframes flick{0%,100%{opacity:.055}50%{opacity:.11}}
+@keyframes scroll{to{transform:translateY(-78px)}}
+@keyframes cat-patrol{0%,56%,100%{transform:translateX(0)}66%{transform:translateX(14px)}78%,88%{transform:translateX(30px)}95%{transform:translateX(12px)}}
+@keyframes cat-legs{0%,56%,88%,100%{transform:translateY(0)}63%,75%,93%{transform:translateY(-2px)}69%,81%{transform:translateY(1px)}}
+@keyframes cat-look{0%,38%,100%{transform:rotate(0)}44%,50%{transform:rotate(-3deg)}55%,60%{transform:rotate(2deg)}}
+@keyframes cat-tail{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(6deg)}}
+@keyframes car-drive{0%{transform:translate(0,0);opacity:0}8%{opacity:1}90%{opacity:1}100%{transform:translate(472px,144px);opacity:0}}
+@keyframes boat-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes blimp-drift{0%,100%{transform:translateX(0)}50%{transform:translateX(16px)}}
+@keyframes bird-fly{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-5px)}}
+@keyframes beam{0%,100%{opacity:.14}50%{opacity:.28}}
+@keyframes wave{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}}
+@keyframes room-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.5px)}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+.cl{animation:drift 18s ease-in-out infinite alternate}
+.sp{animation:spin 3600s linear infinite}
+.sph{animation-duration:43200s}
+.bk{animation:blink 1.4s steps(1) infinite}
+.sw{animation:sway 4.2s ease-in-out infinite}
+.st{animation:steam 2.5s ease-in infinite}
+.pl{animation:pulse 2.6s ease-in-out infinite}
+.fy{animation:floaty 3.2s ease-in-out infinite}
+.shd{animation:shd 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.dh{animation:dash 1.4s linear infinite}
+.fl{animation:flick 3.4s ease-in-out infinite}
+.sc{animation:scroll 14s linear infinite}
+.pc-fan{animation:spin 2.4s linear infinite;transform-box:fill-box;transform-origin:50% 50%}
+.room-scene{animation:room-float 16s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.cat-walk{animation:cat-patrol 17s ease-in-out infinite}
+.cat-leg-a{animation:cat-legs 17s ease-in-out infinite}
+.cat-leg-b{animation:cat-legs 17s ease-in-out infinite reverse}
+.cat-head{animation:cat-look 17s ease-in-out infinite;transform-box:fill-box;transform-origin:left bottom}
+.cat-tail{animation:cat-tail 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:100% 100%}
+.car{animation:car-drive 13s linear infinite}
+.boat{animation:boat-bob 4s ease-in-out infinite}
+.blimp{animation:blimp-drift 10s ease-in-out infinite}
+.bird{animation:bird-fly 6s ease-in-out infinite alternate}
+.bm{animation:beam 4s ease-in-out infinite}
+.wv{animation:wave 5s ease-in-out infinite alternate}
+.bb{animation:bob 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="0" y="0" width="900" height="152" fill="#11161d" rx="12"/><rect x="1" y="1" width="898" height="150" rx="12" fill="none" stroke="#232d3b" stroke-width="2"/><text x="32" y="38" font-family="'Courier New', Courier, monospace" font-size="14" fill="#8FD168">&gt; ABOUT</text><text x="32" y="76" font-family="'Courier New', Courier, monospace" font-size="28" font-weight="bold" fill="#F8F5EA">Jenil Mistry</text><text x="32" y="106" font-family="'Courier New', Courier, monospace" font-size="15" fill="#F8F5EA">Building AI systems, full-stack apps &amp; shooting street frames.</text><text x="32" y="131" font-family="'Courier New', Courier, monospace" font-size="12" fill="#94A0B0">4 followers · 12 repositories · 636 contributions · 552 commits</text><rect x="778" y="29" width="92" height="92" fill="#F8F5EA"/><rect x="782" y="33" width="84" height="84" fill="#0d111a"/><image x="784" y="35" width="80" height="80" preserveAspectRatio="none" style="image-rendering:pixelated;image-rendering:crisp-edges" href="data:image/jpeg;base64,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"/><rect x="777" y="28" width="94" height="94" fill="none" stroke="#8FD168" stroke-width="2" class="pl"/></svg>
